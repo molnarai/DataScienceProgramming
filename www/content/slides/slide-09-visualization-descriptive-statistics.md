@@ -233,6 +233,21 @@ table["temperature"].corr(table["cups"])    # r, from -1 to 1
 
 ***
 
+<p class="dc-kicker">Concept 4, continued</p>
+
+## Anscombe's quartet, drawn
+
+{{< figure src="/imgs/Anscombe%27s_quartet_3.svg.webp" width="600" alt="Anscombe's quartet: four scatter plots with the same fitted line y = 3 + 0.5x but very different shapes" >}}
+
+<p class="dc-small dc-muted">Same mean of x (9) and y (7.50), same variances, same r = 0.82, same line y = 3.00 + 0.500x.<br>
+Figure: <a href="https://en.wikipedia.org/wiki/Anscombe%27s_quartet">Anscombe's quartet, Wikipedia</a> (F. J. Anscombe, 1973).</p>
+
+{{% note %}}
+Ask the room to describe each panel before saying anything: I is a noisy line, II is a curve, III is a perfect line pulled by one outlier, IV is a vertical stack where a single point creates the whole correlation. Every summary on the previous slide is identical for all four.
+{{% /note %}}
+
+***
+
 <p class="dc-kicker">Concept 5</p>
 
 ## A figure is an object
