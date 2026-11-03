@@ -12,7 +12,7 @@ A table describes things: one row per customer, per product, per airport. Some q
 <!--more-->
 The basic operation is a search that spreads outward from a start. **Breadth-first search** works in rings: everything one step away, then everything new that is two steps away. A queue produces that order by itself, and because nearer rings finish first, the first time a node is reached is by a route with the fewest steps. Three details decide whether it works: take from the front of the queue, skip what has been seen, and record a node when it joins the queue. One "came from" note per node recovers the path itself; shortest paths are not unique, and all of them are correct. The nodes a search reaches form a **connected component**, and looking at the components is one of the first things to do with any real network. Finally, fewest steps is not shortest distance. When edges have lengths the search must take the nearest node next, which is Dijkstra's algorithm, and what "shortest" means becomes a modelling decision made by what is put on the edges.
 
-TODO: marquee image
+{{<figure src="imgs/Graph_Traversal_and_Shortest_Path.png" alt="Figure: Graph Traversal and Shortest Path" >}}
 
 ## Listen
 

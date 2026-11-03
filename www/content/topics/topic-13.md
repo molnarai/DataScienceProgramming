@@ -12,7 +12,7 @@ Every program earlier in this course followed a rule that a person wrote. Some r
 <!--more-->
 A **decision tree** predicts by asking yes/no questions about the features, one after another, and a small one can be read and checked against common sense. Let it grow without limit and it gives nearly every training example a verdict of its own: training accuracy only rises, while accuracy on unseen rows rises, stalls, and falls, sometimes below the baseline. That widening gap is **overfitting**, and the depth is chosen on a validation set taken from the training rows, never on the test set. Accuracy also counts mistakes without saying which. The confusion matrix separates false alarms from misses, **precision** and **recall** put numbers on each, and which matters more is a business decision; when the interesting class is rare, accuracy alone is the wrong score. Finally, a model will use any column that helps, including one that would not exist on the day a real prediction is needed. That is **leakage**, and its symptom is a score too good to be true. A model finds what goes together, not what causes what, and it knows only the world it was shown.
 
-TODO: marquee image
+{{<figure src="imgs/Practical_Machine_Learning_Workflow_Infographic.png" alt="Figure: Machine Learning" >}}
 
 ## Listen
 

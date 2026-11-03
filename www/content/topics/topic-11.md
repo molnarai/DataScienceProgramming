@@ -12,7 +12,7 @@ Almost every program looks things up: is this customer already in the list, whic
 <!--more-->
 Two ways of organising the data change that cost. **Binary search** halves a sorted list each round, so a million items take twenty steps; it needs sorted data, fails silently without it, and the sorting has a price that only repeated lookups repay. **Hashing** does not search at all: a hash function computes which bucket a key must be in, and a lookup takes about one step whatever the size. Python's `dict` and `set` are hash tables, which explains two rules met earlier without their reasons — a key must be immutable, and a dictionary has no order. That last point decides which structure to use: a hash table answers "is exactly this key here?", while sorted data also answers "between", "next", and "starts with". Before optimising anything else, look for a scan inside a loop; changing one list to a set is often the whole fix.
 
-TODO: marquee image
+{{<figure src="imgs/Search_Algorithms_and_Hashing_Guide.png" alt="Figure: Searching and Hashing" >}}
 
 ## Listen
 
