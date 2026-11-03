@@ -4,7 +4,7 @@ description = "What a lookup costs and how that cost grows: linear search, binar
 weight = 110
 outputs = ["Reveal"]
 math = false
-thumbnail = "../imgs/slides/.png"
+thumbnail = "../imgs/slides/search-and-hash.png"
 
 [reveal_hugo]
 custom_theme = "css/reveal-robinson.css"

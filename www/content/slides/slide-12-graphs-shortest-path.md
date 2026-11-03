@@ -4,7 +4,7 @@ description = "Graphs as a model of connections: adjacency lists, breadth-first 
 weight = 120
 outputs = ["Reveal"]
 math = false
-thumbnail = "../imgs/slides/.png"
+thumbnail = "../imgs/slides/aerial-transit-graph.png"
 
 [reveal_hugo]
 custom_theme = "css/reveal-robinson.css"

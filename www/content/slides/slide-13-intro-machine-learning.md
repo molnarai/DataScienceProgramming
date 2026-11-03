@@ -4,7 +4,7 @@ description = "Features and target, train and test, the baseline, decision trees
 weight = 130
 outputs = ["Reveal"]
 math = false
-thumbnail = "../imgs/slides/.png"
+thumbnail = "../imgs/slides/machine-learning-50s.png"
 
 [reveal_hugo]
 custom_theme = "css/reveal-robinson.css"
