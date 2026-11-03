@@ -17,7 +17,7 @@ Simulation also brings a difficulty nothing earlier in the course had: run the p
 
 ## Listen
 
-{{< podcast src="https://insight-gsu-edu-msa8700-public-files-us-east-1.s3.us-east-1.amazonaws.com/podcast/building_monte_carlo_simulations_in_python.m4a" title="Building Monte Carlo Simulations in Python" >}}
+{{<podcast src="https://insight-gsu-edu-msa8700-public-files-us-east-1.s3.us-east-1.amazonaws.com/podcast/building_monte_carlo_simulations_in_python.m4a" title="Building Monte Carlo Simulations in Python" >}}
 
 ## Presentation
 

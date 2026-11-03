@@ -16,7 +16,8 @@ TODO: marquee image
 
 ## Listen
 
-TODO: podcast
+{{<podcast src="https://insight-gsu-edu-msa8700-public-files-us-east-1.s3.us-east-1.amazonaws.com/podcast/invisible_mechanics_of_python_search_algorithms.m4a" title="Invisible Mechanics of Python Search Algorithms" >}}
+<!-- https://insight-gsu-edu-msa8700-public-files-us-east-1.s3.us-east-1.amazonaws.com/podcast/invisible_mechanics_of_python_search_algorithms.m4a -->
 
 ## Presentation
 
