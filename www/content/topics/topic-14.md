@@ -11,6 +11,8 @@ numsession: 14
 The last session is a hackathon. Ten challenges, each built on something from this course: reading files and hashing, cleaning and joining tables, plotting, simulation with a confidence interval, fast lookup, shortest paths, and a model that has to beat a baseline. Every student gets their own data, so every student has their own answers. AI assistants are allowed, but they can't solve a challenge for you without your data: you still have to run the code, look at the results, and notice when something is off. Each challenge you solve is checked off on the class leader board within about a minute.
 <!--more-->
 
+{{<figure src="imgs/middle-earth-hackathon-800.png" alt="Figure: Machine Learning" >}}
+
 ## How the game works
 
 The challenges form a gate and three tracks:
