@@ -66,7 +66,7 @@ You test in two places, and they do different jobs:
 | **Locally** | on the cluster, `./run_tests.sh N` | constantly, while you work | Fast feedback on the phase you are writing |
 | **Pipeline** | GitLab, on merge into `testing` | once a phase is done | The record of what passed; this is what counts |
 
-The test suite is not hidden. It lives in [`../test/`](../test/) and you are
+The test suite is not hidden. It lives in `../test/` and you are
 expected to read it. Editing your copy achieves nothing: the pipeline runs the
 course's copy, plus additional tests you do not have.
 
@@ -522,7 +522,7 @@ forty words of your own. Be honest about dead ends, about help from peers or the
 instructor, and about AI tools — which one, what you asked, and whether you used,
 adapted, or rejected the answer. Recording help never costs you marks.
 
-See [`../../../Shared/ASSIGNMENT-JOURNAL.md`](../../../Shared/ASSIGNMENT-JOURNAL.md).
+See `../../../Shared/ASSIGNMENT-JOURNAL.md`.
 
 ## In your journal, answer this
 

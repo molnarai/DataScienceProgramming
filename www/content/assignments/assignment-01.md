@@ -35,7 +35,7 @@ deterministic cousin. Everything stays at the level of core Python: file
 handling, lists, dictionaries, functions, sorting, and string operations.
 Regular expressions are optional and not required anywhere.
 
-Background reading on the math: [`tfidf_tutorial.md`](tfidf_tutorial.md).
+Background reading on the math: `tfidf_tutorial.md`.
 
 ## How to work on this assignment
 
@@ -63,7 +63,7 @@ You test in two places, and they do different jobs:
 Work locally. A local run takes under a second and shows you only the phase you
 asked for. Merge to `testing` when a phase is finished, not after every edit.
 
-The test suite is not hidden. It lives in [`../test/`](../test/) and you are
+The test suite is not hidden. It lives in `../test/` and you are
 expected to read it. If a test fails, read the test, work out what behavior it
 expects, and then decide whether the test or your understanding is right.
 
@@ -611,7 +611,7 @@ Requirements, all of which are tested:
 - Do not print article contents, file names, or debugging output.
 
 The whitespace is checked character by character against
-[`test/fixtures/expected_report.txt`](../test/fixtures/expected_report.txt). If
+`test/fixtures/expected_report.txt`. If
 `test_matches_the_expected_report` fails, run `./run_tests.sh 8` and read the
 diff carefully. It is almost always a missing blank line, a stray trailing
 newline, or two spaces where you wrote one.
@@ -690,7 +690,7 @@ Sanity-check the result yourself before submitting:
 ## The fixture corpus
 
 The tests run against a four-article corpus in
-[`test/fixtures/`](../test/fixtures/), small enough to check by hand. When a
+`test/fixtures/`, small enough to check by hand. When a
 test fails, this table tells you what the correct intermediate values are.
 
 | Article | Category | Tokens after `tokenize()` | Score | Label |
@@ -992,4 +992,4 @@ planning the next lecture.
 once the assignment is submitted: it computes the same idea with smoothing and
 L2 normalization, and running it beside a student's output makes the effect of
 those two choices concrete. See also the "Normalized TF" and "Smoothed IDF"
-sections of [`tfidf_tutorial.md`](tfidf_tutorial.md).
+sections of `tfidf_tutorial.md`.
