@@ -2,4 +2,4 @@
 title: "Slides"
 ---
 
-Presentation slide decks for MSA 8050 topics.
+Presentation slide decks for IFI 8410 topics.
