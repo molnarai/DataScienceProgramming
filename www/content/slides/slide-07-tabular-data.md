@@ -6,23 +6,9 @@ outputs = ["Reveal"]
 math = false
 thumbnail = "../imgs/slides/pandas-working-on-sql.png"
 
-[reveal_hugo]
-custom_theme = "css/reveal-robinson.css"
-slide_number = true
-transition = "none"
-
+[slides]
+class = "side-by-side"
 +++
-
-<style>
-  .reveal .slides section { box-sizing: border-box; }
-  .reveal .dc-kicker { color: #CC0000; font-size: 0.55em; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin: 0 0 4px 0; }
-  .reveal .dc-small { font-size: 0.6em; }
-  .reveal .dc-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-items: start; }
-  .reveal .dc-cols h4 { font-size: 0.6em; margin: 0; color: #003478; }
-  .reveal .dc-ex { font-size: 0.5em; font-weight: 700; color: #333; text-align: left; margin: 10px 0 0 0; border-bottom: 1px solid #d5dbe5; }
-  .reveal .dc-cols .highlight pre, .reveal .dc-cols pre { width: 100%; font-size: 0.42em; margin: 4px 0; box-shadow: none; }
-  .reveal .dc-cols pre code { max-height: none; padding: 6px 10px; }
-</style>
 
 <!-- 00: Shaping Data: The Core Operations of Data Transformation -->
 {{< slide content-image="/imgs/shaping-data/shaping-data00.png" >}}

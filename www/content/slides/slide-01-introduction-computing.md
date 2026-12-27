@@ -5,12 +5,6 @@ weight = 10
 outputs = ["Reveal"]
 math = true
 thumbnail = "/imgs/slides/two-students-working-with-pdp11.png"
-
-[reveal_hugo]
-custom_theme = "css/reveal-robinson.css"
-slide_number = true
-transition = "none"
-
 +++
 
 {{< slide background-image="/imgs/slides/two-students-working-with-pdp11.png" >}}

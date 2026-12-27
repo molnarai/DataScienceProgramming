@@ -21,8 +21,10 @@ buildFuture = true   # show assignments before their release date, as "Preview"
   assignment_update_command = "ifi8410-update"   # named in the notice on assignments that are not released yet
   description = "IFI 8410: a first course in Python programming for business analytics — core Python, the Unix command line and Git, pandas and visualization, and an introduction to machine learning, applied to a term-long retail analytics project."
 
-# The slide decks keep their original layout: it lives in this repo (layouts/**/*.reveal.html, layouts/slides,
-# layouts/partials/{layout,internal,reveal-hugo,slides}, static/reveal-js) instead of the shared theme.
+# Slides come from the shared theme too. To add styles of your own later, put a file into assets/css/ and name it here
+# (for all decks), or under [slides] in one deck:
+# [params.slides]
+#   css = "css/my-slides.css"
 
 [menu]
 [[menu.main]]

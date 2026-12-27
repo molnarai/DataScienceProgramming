@@ -7,61 +7,9 @@ math = false
 thumbnail = "../imgs/slides/pandas-origami.png"
 
 
-[reveal_hugo]
-custom_theme = "css/reveal-robinson.css"
-slide_number = true
-transition = "none"
-
+[slides]
+class = "wide-code"
 +++
-
-<style>
-  .reveal .slides section { box-sizing: border-box; }
-  .reveal .dc-sub { color: #666; font-size: 0.9em; }
-  .reveal .dc-kicker { color: #CC0000; font-size: 0.55em; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin: 0 0 4px 0; }
-  .reveal .dc-small { font-size: 0.75em; }
-  .reveal .dc-muted { color: #666; }
-  .reveal .dc-quote { font-size: 0.85em; border-left: 5px solid #CC0000; background: #f4f6f9; padding: 12px 18px; text-align: left; margin: 18px 0; }
-
-  /* Cards */
-  .reveal .dc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
-  .reveal .dc-grid.three { grid-template-columns: 1fr 1fr 1fr; }
-  .reveal .dc-card { background: #f4f6f9; border-left: 5px solid #003478; padding: 10px 14px; border-radius: 4px; }
-  .reveal .dc-card h3 { margin: 0 0 4px 0; font-size: 0.85em; }
-  .reveal .dc-card p { margin: 0; font-size: 0.62em; }
-  .reveal .dc-card .dc-from { color: #666; font-size: 0.58em; margin-bottom: 6px; }
-  .reveal .dc-card.red { border-left-color: #CC0000; }
-  .reveal .dc-card.red h3 { color: #CC0000; }
-  .reveal .dc-card.green { border-left-color: #2e7d32; }
-  .reveal .dc-card.green h3 { color: #2e7d32; }
-
-  /* Flow */
-  .reveal .dc-flow { display: flex; align-items: center; justify-content: center; gap: 8px; margin: 20px 0; }
-  .reveal .dc-node { background: #f4f6f9; border: 2px solid #003478; border-radius: 6px; padding: 10px 14px; font-size: 0.62em; text-align: center; }
-  .reveal .dc-node.dark { background: #003478; color: #fff; }
-  .reveal .dc-node .dc-owner { margin-top: 4px; font-size: 0.85em; font-style: italic; color: #CC0000; }
-  .reveal .dc-node.dark .dc-owner { color: #cfd8e8; }
-  .reveal .dc-arrow { color: #003478; font-size: 0.9em; font-weight: 700; }
-
-  /* Two columns */
-  .reveal .dc-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; }
-  .reveal .dc-cols h4 { font-size: 0.65em; margin: 6px 0 0 0; }
-  .reveal .dc-cols h4.bad { color: #CC0000; }
-  .reveal .dc-cols h4.good { color: #2e7d32; }
-
-  /* Code */
-  .reveal .highlight pre, .reveal pre { width: 100%; font-size: 0.5em; margin: 8px 0; }
-  .reveal .dc-code-lg pre { font-size: 0.58em; }
-
-  /* Bullets */
-  .reveal .dc-points { margin-top: 8px; }
-  .reveal .dc-points li { font-size: 0.72em; margin-bottom: 0.4em; }
-
-  .reveal .dc-table { font-size: 0.58em; width: 100%; margin-top: 10px; }
-  .reveal .dc-table td { vertical-align: top; }
-
-  .reveal .dc-nb { font-size: 0.6em; }
-  .reveal .dc-nb .num { display: inline-block; width: 1.6em; height: 1.6em; line-height: 1.6em; text-align: center; border-radius: 50%; background: #003478; color: #fff; font-weight: 700; margin-right: 6px; }
-</style>
 
 <p class="dc-kicker">IFI 8410 — Session 8: Python for Data Analysis</p>
 <h1>Python for Data Analysis</h1>

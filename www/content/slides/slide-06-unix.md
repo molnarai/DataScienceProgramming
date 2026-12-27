@@ -6,78 +6,9 @@ outputs = ["Reveal"]
 math = false
 thumbnail = "/imgs/slides/Building_Blocks_of_Modern_Computing.png"
 
-[reveal_hugo]
-custom_theme = "css/reveal-robinson.css"
-slide_number = true
-transition = "none"
-
+[slides]
+class = "wide-code code-nodes"
 +++
-
-<style>
-  .reveal .slides section { box-sizing: border-box; }
-  .reveal .dc-sub { color: #666; font-size: 0.9em; }
-  .reveal .dc-kicker { color: #CC0000; font-size: 0.55em; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin: 0 0 4px 0; }
-  .reveal .dc-small { font-size: 0.75em; }
-  .reveal .dc-muted { color: #666; }
-
-  /* Cards */
-  .reveal .dc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
-  .reveal .dc-grid.three { grid-template-columns: 1fr 1fr 1fr; }
-  .reveal .dc-card { background: #f4f6f9; border-left: 5px solid #003478; padding: 10px 14px; border-radius: 4px; }
-  .reveal .dc-card h3 { margin: 0 0 4px 0; font-size: 0.85em; }
-  .reveal .dc-card p { margin: 0; font-size: 0.62em; }
-  .reveal .dc-card .dc-from { color: #666; font-size: 0.58em; margin-bottom: 6px; }
-  .reveal .dc-card.red { border-left-color: #CC0000; }
-  .reveal .dc-card.red h3 { color: #CC0000; }
-  .reveal .dc-card.green { border-left-color: #2e7d32; }
-  .reveal .dc-card.green h3 { color: #2e7d32; }
-
-  /* Flow */
-  .reveal .dc-flow { display: flex; align-items: center; justify-content: center; gap: 8px; margin: 20px 0; }
-  .reveal .dc-node { background: #f4f6f9; border: 2px solid #003478; border-radius: 6px; padding: 10px 14px; font-size: 0.62em; text-align: center; font-family: var(--r-code-font); }
-  .reveal .dc-node.dark { background: #003478; color: #fff; }
-  .reveal .dc-node .dc-owner { margin-top: 4px; font-size: 0.85em; font-style: italic; color: #CC0000; font-family: var(--r-main-font); }
-  .reveal .dc-node.dark .dc-owner { color: #cfd8e8; }
-  .reveal .dc-arrow { color: #003478; font-size: 0.9em; font-weight: 700; }
-
-  /* Two columns */
-  .reveal .dc-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; }
-  .reveal .dc-cols h4 { font-size: 0.65em; margin: 6px 0 0 0; }
-  .reveal .dc-cols h4.bad { color: #CC0000; }
-  .reveal .dc-cols h4.good { color: #2e7d32; }
-
-  /* Code */
-  .reveal .highlight pre, .reveal pre { width: 100%; font-size: 0.5em; margin: 8px 0; }
-  .reveal .dc-code-lg pre { font-size: 0.58em; }
-
-  /* Terminal */
-  .reveal .dc-term { background: #12233b; color: #e8edf4; border-radius: 6px; padding: 12px 16px; font-family: var(--r-code-font); font-size: 0.52em; text-align: left; line-height: 1.45; margin: 10px 0; }
-  .reveal .dc-term .p { color: #7fb3ff; }
-  .reveal .dc-term .c { color: #ffffff; font-weight: 700; }
-  .reveal .dc-term .o { color: #9fb3c8; }
-  .reveal .dc-term .g { color: #6fd08c; }
-  .reveal .dc-term .e { color: #ff8a70; }
-  .reveal .dc-term .cm { color: #8a9bb0; font-style: italic; }
-
-  /* Bullets */
-  .reveal .dc-points { margin-top: 8px; }
-  .reveal .dc-points li { font-size: 0.72em; margin-bottom: 0.4em; }
-
-  /* Tag row */
-  .reveal .dc-map { display: flex; gap: 10px; align-items: center; font-size: 0.6em; margin: 0 0 10px 0; }
-  .reveal .dc-map span { padding: 3px 10px; border-radius: 12px; background: #f4f6f9; border: 1px solid #003478; }
-  .reveal .dc-map span.py { background: #003478; color: #fff; }
-
-  .reveal .dc-table { font-size: 0.58em; width: 100%; margin-top: 10px; }
-  .reveal .dc-table td { vertical-align: top; }
-  .reveal .dc-table td:first-child { width: 36%; }
-  .reveal .dc-table code { font-size: 0.95em; }
-
-  .reveal .dc-nb { font-size: 0.6em; }
-  .reveal .dc-nb .num { display: inline-block; width: 1.6em; height: 1.6em; line-height: 1.6em; text-align: center; border-radius: 50%; background: #003478; color: #fff; font-weight: 700; margin-right: 6px; }
-  .reveal .dc-path { font-family: var(--r-code-font); font-size: 0.6em; background: #f4f6f9; border: 1px solid #ccc; border-radius: 4px; padding: 8px 12px; display: inline-block; }
-  .reveal .dc-warn { background: #fff4f2; border-left: 5px solid #CC0000; padding: 10px 14px; border-radius: 4px; font-size: 0.62em; text-align: left; margin-top: 14px; }
-</style>
 
 <p class="dc-kicker">IFI 8410 — Session 6: Unix File System and Command Line</p>
 <h1>The Blueprint of Modern Computing</h1>
@@ -536,7 +467,7 @@ if __name__ == "__main__":
 
 ## The shell command and its Python twin
 
-<table class="dc-table">
+<table class="dc-table narrow-first small-code">
   <thead><tr><th>Shell</th><th>Python</th></tr></thead>
   <tbody>
     <tr><td><code>pwd</code></td><td><code>Path.cwd()</code></td></tr>

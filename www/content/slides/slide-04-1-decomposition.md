@@ -6,71 +6,9 @@ outputs = ["Reveal"]
 math = false
 thumbnail = "/imgs/Programming_Function_Coding_Contract.png"
 
-[reveal_hugo]
-custom_theme = "css/reveal-robinson.css"
-slide_number = true
-transition = "none"
-
+[slides]
+class = "large-cards"
 +++
-
-<style>
-  .reveal .slides section { box-sizing: border-box; }
-  .reveal .dc-sub { color: #666; font-size: 0.9em; }
-  .reveal .dc-kicker { color: #CC0000; font-size: 0.55em; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin: 0 0 4px 0; }
-  .reveal .dc-lead { font-size: 1.05em; }
-  .reveal .dc-small { font-size: 0.75em; }
-  .reveal .dc-muted { color: #666; }
-
-  /* Goal → tasks → steps tree */
-  .reveal .dc-goal { display: table; margin: 8px auto 0 auto; padding: 8px 22px; background: #003478; color: #fff; border-radius: 6px; font-weight: 700; font-size: 0.8em; }
-  .reveal .dc-tasks { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 22px; position: relative; }
-  .reveal .dc-tasks::before { content: ""; position: absolute; top: -14px; left: 8%; right: 8%; border-top: 2px solid #003478; }
-  .reveal .dc-task { box-sizing: border-box; flex: 1 1 0; min-width: 150px; background: #f4f6f9; border-top: 4px solid #003478; border-radius: 4px; padding: 8px 10px; font-size: 0.58em; position: relative; }
-  .reveal .dc-tasks.wrap .dc-task { flex: 0 1 30%; }
-  .reveal .dc-task::before { content: ""; position: absolute; top: -16px; left: 50%; height: 12px; border-left: 2px solid #003478; }
-  .reveal .dc-task h4 { font-size: 1.1em; margin: 0 0 6px 0; }
-  .reveal .dc-task ul { margin: 0 0 0 1.1em; }
-  .reveal .dc-task li { margin-bottom: 0.15em; }
-
-  /* Card grid */
-  .reveal .dc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px; }
-  .reveal .dc-card { background: #f4f6f9; border-left: 5px solid #003478; padding: 10px 16px; border-radius: 4px; }
-  .reveal .dc-card h3 { margin: 0 0 4px 0; font-size: 0.95em; }
-  .reveal .dc-card p { margin: 0; font-size: 0.72em; }
-  .reveal .dc-card.red { border-left-color: #CC0000; }
-  .reveal .dc-card.red h3 { color: #CC0000; }
-
-  /* Horizontal flow */
-  .reveal .dc-flow { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 6px; margin: 14px 0; }
-  .reveal .dc-node { background: #f4f6f9; border: 2px solid #003478; border-radius: 6px; padding: 8px 10px; font-size: 0.58em; text-align: center; max-width: 150px; }
-  .reveal .dc-node.dark { background: #003478; color: #fff; }
-  .reveal .dc-node.red { border-color: #CC0000; }
-  .reveal .dc-arrow { color: #003478; font-size: 0.9em; font-weight: 700; }
-  .reveal .dc-flow.tight { flex-wrap: nowrap; gap: 4px; }
-  .reveal .dc-flow.tight .dc-node { max-width: 112px; font-size: 0.5em; padding: 6px 6px; }
-  .reveal .dc-stack { display: flex; flex-direction: column; gap: 6px; }
-
-  /* Payoff lines */
-  .reveal .dc-payoffs { list-style: none; margin: 10px 0 0 0; }
-  .reveal .dc-payoffs li { font-size: 0.8em; margin-bottom: 0.55em; padding-left: 0.2em; }
-  .reveal .dc-payoffs b { color: #003478; display: inline-block; min-width: 7.6em; }
-
-  /* Owners */
-  .reveal .dc-owners { display: grid; grid-template-columns: auto 40px auto; gap: 8px 6px; align-items: center; justify-content: center; margin-top: 14px; }
-  .reveal .dc-owners .dc-node { max-width: none; font-size: 0.65em; }
-
-  .reveal .dc-steps { counter-reset: s; list-style: none; margin: 10px 0 0 0; }
-  .reveal .dc-steps li { counter-increment: s; font-size: 0.8em; margin-bottom: 0.5em; padding-left: 2.2em; position: relative; }
-  .reveal .dc-steps li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 1.5em; height: 1.5em; line-height: 1.5em; text-align: center; border-radius: 50%; background: #003478; color: #fff; font-size: 0.85em; font-weight: 700; }
-  .reveal .dc-success { margin: 18px auto 0 auto; width: 85%; padding: 18px 24px; background: #003478; color: #fff; border-radius: 8px; font-size: 0.85em; line-height: 1.35; text-align: center; }
-  .reveal .dc-node.e4 { max-width: 150px; font-size: 0.55em; }
-  .reveal .dc-owner { margin-top: 6px; font-size: 0.85em; font-style: italic; color: #CC0000; }
-  .reveal .dc-node.dark .dc-owner { color: #fff; }
-  .reveal .dc-levels { font-size: 0.55em; margin-top: 10px; width: 100%; }
-  .reveal .dc-levels td { vertical-align: top; }
-  .reveal .dc-levels td:first-child b { color: #003478; }
-  .reveal .dc-levels th:nth-child(2) { width: 34%; }
-</style>
 
 <p class="dc-kicker">IFI 8410 — Session 4: Functions and Decomposition</p>
 <h1>Decomposition</h1>
