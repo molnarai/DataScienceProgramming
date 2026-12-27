@@ -16,10 +16,13 @@ buildFuture = true   # show assignments before their release date, as "Preview"
 
 [params]
   kind = "course"
-  org = "gsu"        # brand of the slides; ?org=molnar shows the other one
+  org = "gsu"
   math = true
   assignment_update_command = "ifi8410-update"   # named in the notice on assignments that are not released yet
   description = "IFI 8410: a first course in Python programming for business analytics — core Python, the Unix command line and Git, pandas and visualization, and an introduction to machine learning, applied to a term-long retail analytics project."
+
+# The slide decks keep their original layout: it lives in this repo (layouts/**/*.reveal.html, layouts/slides,
+# layouts/partials/{layout,internal,reveal-hugo,slides}, static/reveal-js) instead of the shared theme.
 
 [menu]
 [[menu.main]]

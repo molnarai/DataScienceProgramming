@@ -1,0 +1,2 @@
+{{- /* Code on slides keeps its original colours ("friendly"); the other pages use the shared theme's. */ -}}
+{{- transform.Highlight (trim .Inner "\n\r") (.Get 0) (dict "noClasses" true "style" "friendly") -}}

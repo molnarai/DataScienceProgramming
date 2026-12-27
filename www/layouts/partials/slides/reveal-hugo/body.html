@@ -1,0 +1,13 @@
+{{- /*
+  content-image slides
+
+  Previously a custom full-viewport layer was injected here and toggled on
+  slidechanged, which meant only the current slide's image was ever visible.
+  That broke overview mode (Esc / O) and ?print-pdf, where every slide is
+  rendered at once.
+
+  The slide shortcode now emits reveal.js' own
+      data-background-image + data-background-size="contain"
+  so each image belongs to its slide and is handled by reveal in all views.
+  No extra CSS or JavaScript is required.
+*/ -}}
