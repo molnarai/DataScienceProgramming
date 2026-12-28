@@ -56,7 +56,7 @@ buildFuture = true   # show assignments before their release date, as "Preview"
 #  url = '/resources'
 #  weight = 6
 [[menu.main]]
-  name = 'Blog'
+  name = 'Tutorials & Readings'
   url = '/blog'
   weight = 7
 [[menu.main]]
@@ -67,6 +67,8 @@ buildFuture = true   # show assignments before their release date, as "Preview"
   name = 'GitHub'
   url = 'https://github.com/molnarai/DataScienceProgramming'
   weight = 9
+  [menu.main.params]
+    icon = 'github'   # shown in place of the name
 
 # Transcripts of podcasts and videos are read from here
 [security]
