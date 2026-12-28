@@ -14,10 +14,14 @@ buildFuture = true   # show assignments before their release date, as "Preview"
   [services.googleAnalytics]
     ID = "G-76SMSN09P2"
 
+[outputs]
+  home = ["html", "rss", "json"]   # index.json: the text of the course, for the assistant
+
 [params]
   kind = "course"
   org = "gsu"
   math = true
+  chat = true        # the assistant of https://chat.molnar.ai; `chat = false` in a page keeps it away from there
   assignment_update_command = "ifi8410-update"   # named in the notice on assignments that are not released yet
   description = "IFI 8410: a first course in Python programming for business analytics — core Python, the Unix command line and Git, pandas and visualization, and an introduction to machine learning, applied to a term-long retail analytics project."
 
