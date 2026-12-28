@@ -285,4 +285,4 @@ Several Anatomy cells are written to fail or surprise (UnboundLocalError, the mu
   <li>Stop at each <i>Try it</i> cell — change something and predict the result before you run it.</li>
 </ol>
 
-<p class="dc-small dc-muted" style="margin-top: 30px;">Reference while you work: <a href="../slide-04-1-decomposition/">Decomposition deck</a> · <a href="../../blog/decomposition/">Decomposition reading</a></p>
+<p class="dc-small dc-muted" style="margin-top: 30px;">Reference while you work: <a href="../slide-04-1-decomposition/">Decomposition deck</a> · <a href="https://modules.molnar.ai/decomposition/">Decomposition reading</a></p>

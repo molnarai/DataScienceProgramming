@@ -530,4 +530,4 @@ This is the bridge to the rest of the session. Each function returns a value ins
 
 <p style="margin-top: 40px;">Next: <a href="../slide-04-2-python-functions-scripts/">Python functions and scripts</a></p>
 
-<p class="dc-small dc-muted" style="margin-top: 40px;">Reading: <a href="../../blog/decomposition/">Decomposition: Breaking a Large Problem into Smaller Pieces</a></p>
+<p class="dc-small dc-muted" style="margin-top: 40px;">Reading: <a href="https://modules.molnar.ai/decomposition/">Decomposition: Breaking a Large Problem into Smaller Pieces</a></p>

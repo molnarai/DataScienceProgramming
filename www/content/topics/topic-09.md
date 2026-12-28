@@ -25,7 +25,7 @@ A picture shows what the numbers cannot. Anscombe's quartet is four small datase
 
 ## Read
 
-- [Visualization and Descriptive Statistics](../../blog/visualization-descriptive-statistics/) (lecture notes)
+- [Visualization and Descriptive Statistics](https://modules.molnar.ai/visualization-and-descriptive-statistics/) (lecture notes)
 
 ## Hands-on
 

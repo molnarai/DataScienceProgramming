@@ -25,7 +25,7 @@ With that foundation, the same table operations appear in both SQL and pandas: c
 
 ## Read
 
-- [Tabular Data](../../blog/tabular-data/) (source document for podcast)
+- [Tabular Data](https://modules.molnar.ai/tabular-data/) (source document for podcast)
 
 ## Hands-on
 

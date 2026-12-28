@@ -494,7 +494,7 @@ if __name__ == "__main__":
 
 <div class="dc-grid">
   <div class="dc-card green"><h3><span class="dc-nb"><span class="num">1</span></span>Notebook</h3><p class="dc-from">Guided</p><p><a href="https://github.com/molnarai/DataScienceProgramming/tree/main/06-Unix-Command-Line"><code>06-Unix-Command-Line</code></a> — the word-frequency pipeline, built stage by stage, with a <i>Your turn</i> section at the end.</p></div>
-  <div class="dc-card"><h3><span class="dc-nb"><span class="num">2</span></span>Read</h3><p class="dc-from">Reference</p><p><a href="../../blog/unix-file-system-command-line/">File System and CLI</a> for the commands, <a href="../../blog/unix-core-idea/">UNIX Overview</a> for the ideas, <a href="../../blog/unix-reference/">UNIX Reference</a> to go further.</p></div>
+  <div class="dc-card"><h3><span class="dc-nb"><span class="num">2</span></span>Read</h3><p class="dc-from">Reference</p><p><a href="https://modules.molnar.ai/unix-command-line/02-file-system-and-command-line/">File System and CLI</a> for the commands, <a href="https://modules.molnar.ai/unix-command-line/01-overview/">UNIX Overview</a> for the ideas, <a href="https://modules.molnar.ai/unix-command-line/03-reference/">UNIX Reference</a> to go further.</p></div>
 </div>
 
 <p class="dc-small" style="margin-top: 18px;"><b>Homework 5</b> — organize a directory tree from the shell, run your scripts from the command line, and show the commands you used. Due Wednesday, October 14.</p>

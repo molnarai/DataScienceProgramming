@@ -24,7 +24,7 @@ A **decision tree** predicts by asking yes/no questions about the features, one 
 
 ## Read
 
-- [Introductory Machine Learning](../../blog/intro-machine-learning/) (lecture notes)
+- [Introductory Machine Learning](https://modules.molnar.ai/introductory-machine-learning/) (lecture notes)
 - Kelleher, Mac Namee, *D'Arcy Fundamentals of Machine Learning for Predictive Data Analytics*, 2nd Edition, MIT Press, 2020, ISBN-13 978-0262044691. Electronic version available at the [GSU Library](https://library.gsu.edu).
 
 ## Hands-on

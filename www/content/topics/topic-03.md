@@ -42,7 +42,7 @@ Use the following CLI commands on the Analytics Research Cluster
 | `ifi8410-test` | Saves your work and runs the automatic tests on it. |
 | `ifi8410-submit` | Says "this is the version I want graded". |
 
-Read the document [IFI-8410 Course Tools](../blog/ifi8410-course-tools.md)
+Read the document [IFI-8410 Course Tools](https://modules.molnar.ai/ifi8410-course-tools/02-command-line-tools/)
 
 
 

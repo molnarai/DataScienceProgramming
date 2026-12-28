@@ -25,7 +25,7 @@ Simulation also brings a difficulty nothing earlier in the course had: run the p
 
 ## Read
 
-- [Simulation and Randomness](../../blog/simulation-randomness/) (lecture notes)
+- [Simulation and Randomness](https://modules.molnar.ai/simulation-and-randomness/) (lecture notes)
 
 ## Hands-on
 

@@ -24,7 +24,7 @@ The basic operation is a search that spreads outward from a start. **Breadth-fir
 
 ## Read
 
-- [Graphs and Shortest Path](../../blog/graphs-shortest-path/) (lecture notes)
+- [Graphs and Shortest Path](https://modules.molnar.ai/graphs-and-shortest-path/) (lecture notes)
 
 ## Hands-on
 

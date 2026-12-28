@@ -61,7 +61,7 @@ buildFuture = true   # show assignments before their release date, as "Preview"
   weight = 7
 [[menu.main]]
  name = 'LiveSynthesis'
- url = '/blog/live-synthesis/'
+ url = 'https://modules.molnar.ai/live-synthesis/'
  weight = 8
 [[menu.main]]
   name = 'GitHub'

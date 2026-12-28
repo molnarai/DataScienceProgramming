@@ -23,9 +23,9 @@ The second idea is composition. Unix tools are small programs that each do one t
 - [Unix File System and Command Line](../../slides/slide-06-unix/) — the blueprint of modern computing: one tree, small tools, and text flowing between them
 
 ## Read
-- [The Core Ideas Behind UNIX](../../blog/unix-core-idea/) (source document for podcast)
-- [UNIX File System and Command Line Interface](../../blog/unix-file-system-command-line/) 
-- [UNIX References and Tutorials](../../blog/unix-reference/)
+- [The Core Ideas Behind UNIX](https://modules.molnar.ai/unix-command-line/01-overview/) (source document for podcast)
+- [UNIX File System and Command Line Interface](https://modules.molnar.ai/unix-command-line/02-file-system-and-command-line/) 
+- [UNIX References and Tutorials](https://modules.molnar.ai/unix-command-line/03-reference/)
 
 ## Hands-on
 

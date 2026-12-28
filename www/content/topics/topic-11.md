@@ -25,7 +25,7 @@ Two ways of organising the data change that cost. **Binary search** halves a sor
 
 ## Read
 
-- [Search and Hashing](../../blog/search-hashing/) (lecture notes)
+- [Search and Hashing](https://modules.molnar.ai/search-and-hashing/) (lecture notes)
 
 ## Hands-on
 

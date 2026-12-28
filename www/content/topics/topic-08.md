@@ -25,7 +25,7 @@ Two ideas then carry the computing itself. **Vectorized thinking** says what hap
 
 ## Read
 
-- [Python for Data Analysis](../../blog/python-data-analysis/) (lecture notes)
+- [Python for Data Analysis](https://modules.molnar.ai/python-data-analysis/) (lecture notes)
 
 ## Hands-on
 
